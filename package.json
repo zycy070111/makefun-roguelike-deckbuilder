@@ -1,0 +1,6 @@
+{
+  "name": "makefun-roguelike-deckbuilder",
+  "private": true,
+  "type": "module",
+  "license": "MIT"
+}

@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Embervault — a roguelike deckbuilder</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #0b1220; display: grid; place-items: center; }
+  canvas { display: block; box-shadow: 0 12px 60px rgba(0,0,0,.6); border-radius: 8px; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="480" role="img"
+  aria-label="Embervault, a roguelike deckbuilder. Click cards, enemies and map rooms, or use keys 1-9 to play cards, Q and W for potions, D for your deck, Space to end the turn."></canvas>
+<noscript><p style="color:#f3e9d2;font-family:Georgia,serif">Embervault needs JavaScript enabled.</p></noscript>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
